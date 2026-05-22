@@ -1,0 +1,159 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    background:#c40000;
+    color:white;
+    padding:0.6rem 2rem;
+}
+
+/* NAV PRINCIPAL */
+nav{
+    display:flex;
+    align-items:center;
+    margin:5vh;
+    gap:10px;
+    justify-content:start;
+    padding:1rem 3vw;
+    border-bottom:2px solid #e5e5e5;
+}
+
+.logo{
+    width:90px;
+}
+
+/* MENU */
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:2rem;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#c40000;
+}
+
+/* SEÇÃO PRINCIPAL */
+.rei-bloco{
+    display:grid;
+    grid-template-columns:250px 1fr 400px;
+    min-height:70vh;
+}
+
+/* MENU LATERAL */
+.bloco1{
+    background:#c40000;
+    padding:2rem 1rem;
+}
+
+.bloco1 ul{
+    list-style:none;
+}
+
+.bloco1 li{
+    margin:1rem 0;
+}
+
+.bloco1 a{
+    color:white;
+    text-decoration:none;
+    font-size:1rem;
+}
+
+/* IMAGEM CENTRAL */
+.bloco2{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* TEXTO DIREITA */
+.bloco3{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:3rem;
+    gap:1.5rem;
+}
+
+.bloco3 h1{
+    font-size:2rem;
+    color:#222;
+}
+
+/* BOTÃO */
+.bloco3 button{
+    background:#c40000;
+    color:white;
+    border:none;
+    padding:1rem 2rem;
+    border-radius:30px;
+    font-size:1rem;
+    width:fit-content;
+    cursor:pointer;
+}
+
+.bloco3 button:hover{
+    background:#a80000;
+}
+
+/* RESPONSIVIDADE */
+
+/* tablets */
+@media (max-width:1000px){
+
+.rei-bloco{
+    grid-template-columns:200px 1fr;
+}
+
+.bloco3{
+    grid-column:span 2;
+}
+
+}
+
+/* celular */
+@media (max-width:700px){
+
+nav{
+    flex-direction:column;
+    gap:1rem;
+}
+
+nav ul{
+    overflow-x:auto;
+}
+
+.rei-bloco{
+    grid-template-columns:1fr;
+}
+
+.bloco1{
+    order:2;
+}
+
+.bloco3{
+    order:3;
+    text-align:center;
+}
+
+.bloco3 button{
+    margin:auto;
+}
+
+}

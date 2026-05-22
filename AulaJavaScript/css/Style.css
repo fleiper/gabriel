@@ -1,0 +1,49 @@
+
+/*mobile first*/
+/*Seção Mobile*/
+.image img{
+    display: none;
+    width: 50vw;
+}
+
+.mainContainer{
+    max-width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.inputContainer{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+*{
+    margin: 0;
+}
+.loginForn{
+    display: flex;
+    flex-direction: column;
+    gap:3vh;
+}
+
+/*Seção Web*/
+@media (min-width: 810px){
+    .image img{
+        display: block;
+    }
+    .image{
+        width: 60vw;
+        height: 100vh;
+    }
+    .inputContainer{
+        padding: 5%;
+        width: 40vw;
+    }
+    .mainContainer{
+        flex-wrap: nowrap;
+    }
+}

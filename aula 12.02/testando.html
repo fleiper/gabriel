@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Botão com barra animada</title>
+<style>
+  /* Reset simples */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body, html {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f0f0;
+  }
+
+  /* Botão base */
+  button {
+    position: relative; /* Para posicionar o ::before relativamente ao botão */
+    width: 200px;
+    height: 60px;
+    border: 2px solid #333;
+    background-color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    overflow: hidden; /* Para esconder barras que ultrapassarem */
+    border-radius: 10px;
+    z-index: 1;
+  }
+
+  /* Barra colorida como pseudo-elemento ::before */
+  button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;      /* barra ocupa largura total */
+    height: 0;        /* inicialmente oculta (altura zero) */
+    background: linear-gradient(90deg, #ff3366, #ff9933);
+    transition: height 0.4s ease; /* animação da altura */
+    z-index: -1;      /* atrás do texto do botão */
+  }
+
+  /* Ao passar o mouse, barra cresce para 30% da altura do botão */
+  button:hover::before {
+    height: 30%;
+  }
+</style>
+</head>
+<body>
+  <button>Button</button>
+</body>
+</html>
